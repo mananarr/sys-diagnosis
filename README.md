@@ -1,52 +1,59 @@
-J.A.R.V.I.S. - System Diagnostic CLI
+# J.A.R.V.I.S. — System Diagnostic CLI
 
-A lightweight, cross-platform command-line tool built in Python. Designed for IT Support Specialists and Systems Administrators to perform rapid, one-touch health checks on local machines.
+> A lightweight, cross-platform command-line tool built in Python. Designed for IT Support Specialists and Systems Administrators to perform rapid, one-touch health checks on local machines.
 
-🚀 Features
+---
 
-Cross-Platform Compatibility: Runs seamlessly on Windows, macOS, and Linux.
+## 🚀 Features
 
-System Profiling: Instantly fetches OS version, kernel/release info, and machine architecture.
+| Feature | Description |
+|---|---|
+| **Cross-Platform** | Runs seamlessly on Windows, macOS, and Linux |
+| **System Profiling** | Fetches OS version, kernel/release info, and machine architecture |
+| **Hardware Utilization** | Real-time CPU and RAM percentage readouts |
+| **Storage Checks** | Monitors the primary drive (`C:\` on Windows, `/` on Unix) |
+| **Network Connectivity** | Validates outbound internet access by pinging external DNS |
+| **Color-Coded Output** | ⚠️ Yellow warnings and 🔴 red critical flags for fast visual triage |
 
-Hardware Utilization: Real-time percentage readouts for CPU and RAM.
+---
 
-Storage Checks: Monitors the primary drive (C:\ on Windows, / on Unix) to quickly identify low-storage scenarios.
+## 🛠️ Prerequisites
 
-Network Connectivity: Validates outbound internet access by pinging external DNS.
+- Python **3.6+**
+- [`psutil`](https://pypi.org/project/psutil/) — handles cross-platform hardware querying
 
-Color-Coded Output: Warnings (Yellow) and Critical limits (Red) automatically flag high resource usage for fast visual triage.
+---
 
-🛠️ Prerequisites
+## 📦 Installation
 
-Python 3.6+ installed on your system.
+**1. Clone the repository:**
 
-The psutil library (handles cross-platform hardware querying).
-
-📦 Installation
-
-Clone the repository:
-
-git clone [https://github.com/yourusername/jarvis-cli.git](https://github.com/yourusername/jarvis-cli.git)
+```bash
+git clone https://github.com/yourusername/jarvis-cli.git
 cd jarvis-cli
+```
 
+**2. Install dependencies:**
 
-Install dependencies:
-It's recommended to use a virtual environment, but you can install globally:
+> It's recommended to use a virtual environment, but you can install globally.
 
+```bash
 pip install -r requirements.txt
+```
 
+---
 
-(Note: If you don't have a requirements file, simply run pip install psutil)
-
-💻 Usage
+## 💻 Usage
 
 Run the script directly from your terminal or command prompt:
 
+```bash
 python jarvis_diag.py
+```
 
+### Example Output
 
-Example Output
-
+```
       _    _    ___ __   __ ___  ___ 
      | |  / \  | _ \\ \ / /|_ _|/ __|
   _  | | / _ \ |   / \ V /  | | \__ \
@@ -84,18 +91,19 @@ Pinging 8.8.8.8...
 Status:     ONLINE (Connection Successful)
 
 Diagnostic Complete.
+```
 
+---
 
-🧠 Why I Built This (For IT Support Portfolios)
+## 🧠 Why I Built This
 
-This tool was built to demonstrate an understanding of operating system architectures, resource management, and process automation using Python. It shifts the paradigm from manual GUI-based troubleshooting (Task Manager/Activity Monitor) to a scriptable, automatable workflow.
+This tool was built to demonstrate an understanding of operating system architectures, resource management, and process automation using Python. It shifts the paradigm from manual GUI-based troubleshooting (Task Manager / Activity Monitor) to a scriptable, automatable workflow — making it a useful addition to any IT support portfolio.
 
-📝 Future Roadmap / Improvements
+---
 
-[ ] Export reports to JSON or CSV for audit logging.
+## 📝 Roadmap
 
-[ ] Add an --uptime flag to specifically check for pending reboots.
-
-[ ] Integrate a network speed test module.
-
-[ ] Auto-detect and list the top 3 processes consuming the most memory.
+- [ ] Export reports to JSON or CSV for audit logging
+- [ ] Add an `--uptime` flag to check for pending reboots
+- [ ] Integrate a network speed test module
+- [ ] Auto-detect and list the top 3 processes consuming the most memory
