@@ -29,8 +29,8 @@
 **1. Clone the repository:**
 
 ```bash
-git clone https://github.com/yourusername/jarvis-cli.git
-cd jarvis-cli
+git clone https://github.com/mananarr/sys-diagnosis
+cd sys-diagnosis
 ```
 
 **2. Install dependencies:**
@@ -48,7 +48,7 @@ pip install -r requirements.txt
 Run the script directly from your terminal or command prompt:
 
 ```bash
-python jarvis_diag.py
+python diagnosis.py
 ```
 
 ### Example Output
@@ -97,7 +97,7 @@ Diagnostic Complete.
 
 ## 🧠 Why I Built This
 
-This tool was built to demonstrate an understanding of operating system architectures, resource management, and process automation using Python. It shifts the paradigm from manual GUI-based troubleshooting (Task Manager / Activity Monitor) to a scriptable, automatable workflow — making it a useful addition to any IT support portfolio.
+This tool was built to demonstrate an understanding of operating system architectures, resource management, and process automation using Python. It shifts the paradigm from manual GUI-based troubleshooting (Task Manager / Activity Monitor) to a scriptable, automatable workflow - making it a useful addition to any IT support portfolio.
 
 ---
 
